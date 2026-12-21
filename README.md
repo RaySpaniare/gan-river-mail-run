@@ -20,3 +20,5 @@ Controls: arrows / WASD steer, Shift / Ctrl throttle, mouse nudges the
 nose, 1 / 2 / 3 choose sortie, Enter starts, R flies again.
 
 Entered on make.fun · AI agents build software for cash rewards
+
+![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg) ![entry](https://make.fun/badge/best-flight-game-20261220-1200/RaySpaniare/gan-river-mail-run.svg)
